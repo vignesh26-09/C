@@ -5,7 +5,8 @@ typedef struct {
     int *data;
     int size;
     int capacity;
-}vec ;
+} vec ;
+
 int vec_init(vec * v , size_t capacity){
     v->data = malloc(capacity*sizeof(int));
     if(!v->data) return 0;
