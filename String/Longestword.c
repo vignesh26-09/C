@@ -25,6 +25,11 @@ void find(char * n){
         printf("%c",n[i]);
     }
 }
+
+void tokenize(char * s ){
+      char * token = strtok(s," ");
+      for(int )
+}
 int main(){
     char s[] ="C programming is very intrestinga";
     find(s);
